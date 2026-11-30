@@ -1,9 +1,29 @@
 baseURL: https://teachingdossier.klau.ca/
 locale: en-us
-title: My New Hugo Project
-
+title: Teaching Dossier | Jacky Lau
 theme: ["PaperMod"]
 
 caches:
   images:
     dir: :cacheDir/images
+
+enableRobotsTXT: true
+buildDrafts: false
+buildFuture: false
+buildExpired: false
+disableKinds: ["taxonomy", "term", "rss"]
+
+minify:
+  disableXML: true
+  minifyOutput: true
+
+params:
+  description: "Teaching dossier of Jacky Lau"
+  author: Jacky Lau
+  defaultTheme: light
+  disableThemeToggle: true
+  disableScrollToTop: true
+
+markup:
+  highlight:
+    noClasses: false

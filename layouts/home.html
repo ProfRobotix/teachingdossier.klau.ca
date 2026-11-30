@@ -1,0 +1,32 @@
+{{ define "main" }}
+<article class="dossier-home">
+  <header class="dossier-intro">
+    <p class="dossier-eyebrow">Teaching / Learning / Leadership</p>
+    <h1>Teaching Dossier</h1>
+    <p class="dossier-author">Jacky Lau</p>
+  </header>
+  <section class="dossier-about" aria-labelledby="about-heading">
+    <h2 id="about-heading">About Me</h2>
+    <div class="post-content md-content">{{ .Content }}</div>
+  </section>
+  <section class="dossier-contents" aria-labelledby="contents-heading">
+    <div class="dossier-contents-heading">
+      <div>
+        <p class="dossier-eyebrow">Explore the dossier</p>
+        <h2 id="contents-heading">Table of Contents</h2>
+      </div>
+    </div>
+    <ol class="dossier-section-list">
+      {{- range $index, $item := site.Menus.main }}
+      <li>
+        <a href="{{ $item.URL }}">
+          <span class="dossier-section-number" aria-hidden="true">{{ printf "%02d" (add $index 1) }}</span>
+          <span>{{ $item.Name }}</span>
+          <span class="dossier-section-arrow" aria-hidden="true">&rarr;</span>
+        </a>
+      </li>
+      {{- end }}
+    </ol>
+  </section>
+</article>
+{{ end }}

@@ -1,0 +1,20 @@
+<header class="header">
+  <nav class="header-nav dossier-nav" aria-label="Main navigation">
+    <div class="logo">
+      <a href="{{ site.Home.RelPermalink }}">{{ site.Title }}</a>
+    </div>
+    <div class="dossier-nav-links">
+      <a class="dossier-social-link" href="https://ca.linkedin.com/in/jackykklau" aria-label="Jacky Lau on LinkedIn" title="LinkedIn">
+        {{ partial "svg.html" (dict "name" "linkedin") }}
+      </a>
+      <details class="section-menu">
+        <summary>Sections</summary>
+        <ul>
+          {{- range site.Menus.main }}
+          <li><a href="{{ .URL }}"{{ if $.IsMenuCurrent "main" . }} aria-current="page"{{ end }}>{{ .Name }}</a></li>
+          {{- end }}
+        </ul>
+      </details>
+    </div>
+  </nav>
+</header>
