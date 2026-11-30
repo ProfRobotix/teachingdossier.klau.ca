@@ -1,5 +1,9 @@
-baseURL: https://example.org/
+baseURL: https://teachingdossier.klau.ca/
 locale: en-us
 title: My New Hugo Project
 
 theme: ["PaperMod"]
+
+caches:
+  images:
+    dir: :cacheDir/images
