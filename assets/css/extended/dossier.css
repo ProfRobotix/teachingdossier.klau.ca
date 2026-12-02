@@ -93,6 +93,13 @@ body.list {
     margin: 0.6rem 0;
 }
 
+.dossier-subtitle {
+    color: #315d70;
+    font-size: clamp(1.1rem, 2.5vw, 1.35rem);
+    font-weight: 500;
+    margin: 0.25rem 0 0.85rem;
+}
+
 .dossier-author {
     color: var(--secondary);
     font-size: 1.15rem;
@@ -110,6 +117,20 @@ body.list {
 
 .dossier-about .post-content {
     margin: 1rem 0 0;
+}
+
+.dossier-about-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 12rem;
+    gap: 2rem;
+    align-items: center;
+}
+
+.dossier-profile-photo {
+    width: 12rem;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 50%;
 }
 
 .dossier-contents-heading {
@@ -162,5 +183,15 @@ body.list {
 
     .dossier-intro {
         margin-bottom: 2.5rem;
+    }
+
+    .dossier-about-layout {
+        grid-template-columns: 1fr;
+        justify-items: center;
+        gap: 1rem;
+    }
+
+    .dossier-profile-photo {
+        width: 9rem;
     }
 }

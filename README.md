@@ -1,6 +1,7 @@
 # Teaching dossier
 
 Edit `content/_index.md` to update the About Me introduction on the home page.
+The home page profile photo is `content/profile-photo.jpg`.
 
 Each dossier section lives in its own folder under `content/`. Edit the
 folder's `index.md` to update the page, and place its images or other files

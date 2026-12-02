@@ -5,7 +5,7 @@ menu:
     weight: 2
 ---
 
-My teaching portfolio spans the full undergraduate arc, allowing me to intentionally scaffold foundational analytical and hardware skills into complex, software-centric upper-year systems.
+Over the past six years as a Professor at **Seneca Polytechnic**, I have designed, delivered, and continuously improved six progressively specialized engineering courses across all four years of the Bachelor of Engineering (Software Engineering) program, intentionally scaffolding foundational analytical and hardware skills into complex, software-centric upper-year systems.
 
 | Year | Course | Core Pedagogical Focus & Key Innovations |
 | --- | --- | --- |
@@ -15,15 +15,21 @@ My teaching portfolio spans the full undergraduate arc, allowing me to intention
 | 3rd Year | Embedded Systems `[Course Code]` | **Real-World Problem Solving:** Applied EDI-focused, real-world engineering design constraints requiring feasible hardware-software integration and justified design trade-offs. |
 | 4th Year | Robotics `[Course Code]` | **Industry-Aligned Specialization:** Shifted focus from traditional mechatronics to mobile robotics and software architecture, preparing graduates for modern, software-driven industrial automation. |
 
-## Competition Mentorship & Student Supervision
+## University of Toronto Teaching Experience
 
-Beyond formal coursework, I actively mentor students in high-pressure, applied design environments:
+Alongside my faculty role at Seneca, I have served as a Teaching Assistant at the **University of Toronto**, working directly with undergraduate and graduate engineering cohorts across core mechatronics and vision laboratories:
 
-- **Engineering Competition Coaching:** Mentored an undergraduate student team to **1st Place at the Ontario Engineering Competition (OEC)** and **3rd Place at the Canadian Engineering Competition (CEC)**. Coaching centered on disciplined scoping, rapid prototyping, and applying the KISS principle to deliver a reliable, competition-ready system under strict time constraints.
-- **Research & Curriculum Supervision:** Hired and supervised undergraduate student assistants to collaborate on embedded programming and K–12 STEM curriculum development for my offline microcontroller AI project, providing them with structured, real-world project management and R&D experience.
+- **MIE444 (Mechatronics Principles):** Guided fourth-year students through industry-aligned hardware integration, engineering-level design reviews, and troubleshooting.
+- **MIE438 (Microprocessors and Embedded Microcontrollers):** Supported hands-on embedded systems development, debugging, and low-level hardware-software interfacing.
+- **ECE516 (Intelligent Image Processing):** Assisted undergraduate and graduate students with applied computer vision and image processing workflows.
+
+## Competition Mentorship & Capstone Supervision
+
+- **Engineering Competition Coaching:** Mentored an undergraduate student team to **1st Place at the Ontario Engineering Competition (OEC)** and **3rd Place at the Canadian Engineering Competition (CEC)**, emphasizing disciplined scoping, rapid prototyping, and the KISS principle under strict time constraints.
+- **Capstone & Research Supervision:** Supervise college capstone teams through the CAROBOT Learning and Research Organization and hire undergraduate student assistants to collaborate on embedded programming and K–12 STEM curriculum development.
 
 ## Evidence of Teaching Effectiveness
 
-- **Quantitative Evaluations:** `[Insert summary table of course evaluation scores vs. departmental averages across the 5 courses]`
+- **Quantitative Evaluations:** `[Insert summary table of course evaluation scores vs. departmental averages across your Seneca courses]`
 - **Qualitative Feedback:** `[Insert 3–4 representative student quotes highlighting active tutorials, hands-on labs, and industry relevance]`
 - **Peer Reviews:** `[Insert excerpts from any faculty peer observations]`

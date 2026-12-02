@@ -5,18 +5,17 @@ menu:
     weight: 3
 ---
 
-## Authentic Assessment and AI Integration
+## Authentic Assessment: Training Students to Supervise AI
 
-Rapid advancements in generative AI require a fundamental shift in how engineering educators evaluate student mastery. Rather than relying on easily automated deliverables, I design assessments that verify deep conceptual ownership:
+Preparing engineers to supervise AI as a junior engineer requires assessments that test independent competence, critical verification, and technical ownership rather than easily automated deliverables:
 
-- **Practical Hardware Verification:** In my first-year electronics course, lab exercises culminate in a live, hands-on lab test. Students must physically wire, measure, and troubleshoot circuits on a breadboard, ensuring they possess foundational hardware skills that automated tools cannot replicate.
-- **Transparent AI Usage & Oral Code Defense:** In my third-year microprocessor project, students are encouraged to use AI as a productivity tool, provided they strictly cite its use. However, a defined core of the project must be original work. To verify authorship and comprehension, I conduct targeted oral code defenses—questioning students on specific implementation choices (e.g., why a particular variable was initialized to `100`). If a student authored the solution, they can articulate the engineering rationale behind it.
-- **Competency-Based Assessment:** Building on recent professional development at a competency-based assessment conference, I am implementing a competency-based evaluation framework in my upcoming `[January Course Name]` course to measure mastery against clear, industry-aligned skill benchmarks.
+- **Practical Hardware Verification (Independent Mastery):** In my first-year electronics course, lab exercises culminate in a live, hands-on lab test. Students must physically wire, measure, and troubleshoot circuits on a breadboard, ensuring they build the foundational physical intuition required to audit automated or simulated outputs later in their degree.
+- **Transparent AI Usage & Oral Code Defense (Design Review Supervision):** In my third-year microprocessor project, students may use AI as a junior-level productivity tool, provided they strictly cite its use and author a defined original core. To verify that students can truly supervise and stand behind their deliverables, I conduct targeted oral code defenses—questioning specific implementation choices (e.g., why a variable was initialized to `100`). Much like a senior engineer reviewing a junior's work, a student must be able to articulate and defend the engineering rationale behind every line they submit.
+- **Competency-Based Assessment:** Building on recent pedagogical workshops, I redesigned a first-year engineering course to integrate a competency-based evaluation framework—launching in **January 2027**—to measure mastery against clear, industry-aligned skill benchmarks.
 
-## Industry-Aligned Rigor and Design Reviews
+## Industry-Aligned Rigor and Educational Hardware
 
-Drawing directly from my background in aerospace manufacturing, lean methodology, and quality control, I structure upper-year labs and capstone reviews to mirror professional engineering environments:
+Drawing directly from my background in aerospace manufacturing, robotics, and quality control, I structure upper-year labs and capstone reviews to mirror professional engineering environments:
 
-- **Engineering-Level Reviews:** Rather than grading projects solely on final output, I conduct structured design reviews where students must defend component tolerances, justified trade-offs, and system feasibility.
-- **Traceability and Documentation:** Students are trained to maintain clear documentation and testing logs—instilling the discipline of functional testing and verifiable paper trails expected in regulated industries.
-- **Scalable Hardware-AI Modules:** I am actively expanding my offline microcontroller AI inference platform—originally built for K–12 outreach—into a post-secondary lab module, allowing undergraduate students to experience model deployment, hardware latency, and physical edge-AI constraints firsthand.
+- **Engineering-Level Reviews & Traceability:** Rather than grading projects solely on final output, I conduct structured design reviews where students must defend component tolerances, justified trade-offs, and system feasibility while maintaining clear testing logs and verifiable documentation.
+- **Custom Educational Tooling:** Through CAROBOT, I have engineered custom educational hardware (**CAROBOT SwissCHEESE**), visual programming environments (**Cardublock**), and an **offline microcontroller AI inference platform**—giving learners tangible experience with embedded systems, model deployment, and physical edge-AI constraints.

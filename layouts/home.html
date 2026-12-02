@@ -3,11 +3,17 @@
   <header class="dossier-intro">
     <p class="dossier-eyebrow">Teaching / Learning / Leadership</p>
     <h1>Teaching Dossier</h1>
-    <p class="dossier-author">Jacky Lau</p>
+    <p class="dossier-subtitle">Navigating the Culture Shift: Preparing Engineers to Supervise AI as a Junior Engineer</p>
+    <p class="dossier-author">Jacky Lau, CD, MASc, P.Eng., PMP</p>
   </header>
   <section class="dossier-about" aria-labelledby="about-heading">
     <h2 id="about-heading">About Me</h2>
-    <div class="post-content md-content">{{ .Content }}</div>
+    <div class="dossier-about-layout">
+      <div class="post-content md-content">{{ .Content }}</div>
+      {{- with .Resources.GetMatch "profile-photo.jpg" }}
+      <img class="dossier-profile-photo" src="{{ .RelPermalink }}" alt="Jacky Lau" width="{{ .Width }}" height="{{ .Height }}">
+      {{- end }}
+    </div>
   </section>
   <section class="dossier-contents" aria-labelledby="contents-heading">
     <div class="dossier-contents-heading">
