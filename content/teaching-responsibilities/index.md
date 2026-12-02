@@ -15,6 +15,13 @@ My teaching portfolio spans the full undergraduate arc, allowing me to intention
 | 3rd Year | Embedded Systems `[Course Code]` | **Real-World Problem Solving:** Applied EDI-focused, real-world engineering design constraints requiring feasible hardware-software integration and justified design trade-offs. |
 | 4th Year | Robotics `[Course Code]` | **Industry-Aligned Specialization:** Shifted focus from traditional mechatronics to mobile robotics and software architecture, preparing graduates for modern, software-driven industrial automation. |
 
+## Competition Mentorship & Student Supervision
+
+Beyond formal coursework, I actively mentor students in high-pressure, applied design environments:
+
+- **Engineering Competition Coaching:** Mentored an undergraduate student team to **1st Place at the Ontario Engineering Competition (OEC)** and **3rd Place at the Canadian Engineering Competition (CEC)**. Coaching centered on disciplined scoping, rapid prototyping, and applying the KISS principle to deliver a reliable, competition-ready system under strict time constraints.
+- **Research & Curriculum Supervision:** Hired and supervised undergraduate student assistants to collaborate on embedded programming and K–12 STEM curriculum development for my offline microcontroller AI project, providing them with structured, real-world project management and R&D experience.
+
 ## Evidence of Teaching Effectiveness
 
 - **Quantitative Evaluations:** `[Insert summary table of course evaluation scores vs. departmental averages across the 5 courses]`
