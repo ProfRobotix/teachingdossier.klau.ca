@@ -12,11 +12,16 @@
       </a>
       <details class="section-menu">
         <summary>Sections</summary>
-        <ul>
-          {{- range site.Menus.main }}
-          <li><a href="{{ .URL }}"{{ if $.IsMenuCurrent "main" . }} aria-current="page"{{ end }}>{{ .Name }}</a></li>
+        <ol>
+          {{- range $index, $item := site.Menus.main }}
+          <li>
+            <a href="{{ $item.URL }}"{{ if $.IsMenuCurrent "main" $item }} aria-current="page"{{ end }}>
+              <span class="dossier-section-number" aria-hidden="true">{{ printf "%02d" (add $index 1) }}</span>
+              <span>{{ $item.Name }}</span>
+            </a>
+          </li>
           {{- end }}
-        </ul>
+        </ol>
       </details>
     </div>
   </nav>

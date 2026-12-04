@@ -25,5 +25,8 @@ params:
   disableScrollToTop: true
 
 markup:
+  goldmark:
+    renderer:
+      unsafe: true
   highlight:
     noClasses: false

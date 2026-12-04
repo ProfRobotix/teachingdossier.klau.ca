@@ -3,7 +3,7 @@
   <header class="dossier-intro">
     <p class="dossier-eyebrow">Teaching / Learning / Leadership</p>
     <h1>Teaching Dossier</h1>
-    <p class="dossier-subtitle">Navigating the Culture Shift: Preparing Engineers to Supervise AI as a Junior Engineer</p>
+    <p class="dossier-subtitle">Navigating the Culture Shift:<br/>Preparing Engineers to Supervise AI as a Junior Engineer</p>
     <p class="dossier-author">Jacky Lau, CD, MASc, P.Eng., PMP</p>
   </header>
   <section class="dossier-about" aria-labelledby="about-heading">
@@ -11,7 +11,8 @@
     <div class="dossier-about-layout">
       <div class="post-content md-content">{{ .Content }}</div>
       {{- with .Resources.GetMatch "profile-photo.jpg" }}
-      <img class="dossier-profile-photo" src="{{ .RelPermalink }}" alt="Jacky Lau" width="{{ .Width }}" height="{{ .Height }}">
+      {{- $avatar := .Fill "480x480 Smart" }}
+      <img class="dossier-profile-photo" src="{{ $avatar.RelPermalink }}" alt="Jacky Lau" width="{{ $avatar.Width }}" height="{{ $avatar.Height }}">
       {{- end }}
     </div>
   </section>
